@@ -147,3 +147,5 @@ pytest
 | `scripts/` | data download, analyses, figures |
 | `results/` | all numbers quoted above |
 | `tests/` | 13 tests on synthetic data |
+
+Code: MIT licence. Data keep the licences of their sources.
